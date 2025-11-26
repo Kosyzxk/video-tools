@@ -1,0 +1,5 @@
+{
+  "name": "小康素材批量处理库",
+  "description": "基于浏览器的强大视频工具箱，由 Gemini AI 驱动。功能包括批量分辨率调整、智能中文字幕生成、视频裁剪和片头片尾剪辑。",
+  "requestFramePermissions": []
+}
